@@ -1,0 +1,40 @@
+.calculator{
+
+    border: 1px solid black;
+    width: 200px;
+    height: 250px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    background-color: rgb(44, 48, 46);
+}
+body{
+
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    margin-top: 200px;
+}
+input{
+
+    width: 192px;
+    height: 40px;
+
+}
+.btn{
+
+    padding: 8px 15px;
+    border: 1px solid black;
+    border-radius: 2px;
+    font-size: large;
+    
+}
+.buttons{
+
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr ;
+    row-gap: 4px;
+    column-gap: 4px;
+    
+}
